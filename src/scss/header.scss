@@ -1,0 +1,125 @@
+// Header Styles
+
+header {
+    position: relative;
+    z-index: 1;
+}
+
+.custom-logo-link img {
+    width: 200px;
+}
+
+.site-title {
+    display: none;
+    visibility: hidden;
+}
+
+// Mobile Menu Styles
+
+@media (max-width: 991px) {
+    .navbar-collapse {
+      position: fixed;
+      top: 0;
+      left: -85%;
+      transition: 0.8s ease;
+      z-index: 999;
+      padding-left: 15px;
+      padding-right: 15px;
+      padding-bottom: 15px;
+      width: 85%;
+      height: 100%;
+      background-color: #fff;
+      box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+      pointer-events: none;
+      visibility: hidden;
+    }
+  
+    .active.navbar-collapse {
+      visibility: visible;
+      pointer-events: fill;
+      left: 0;
+    }
+  
+    @media (min-width: 700px) {
+      .navbar-collapse {
+        left: -50%;
+        width: 50%;
+      }
+    
+      .active.navbar-collapse {
+        left: 0; 
+      }
+    }
+    .navbar-toggler {
+      z-index: 100;
+      border: 1px solid $primary;
+      height: 40px;
+      background-color: $tertiary;
+    }
+    
+      .navbar-nav {
+        padding: 0 16px 1rem;
+        font-size: 1.5rem;
+        margin-left: 0;
+        li.nav-item {
+          border-bottom: 1px solid #333;
+          a {
+            color: $basic;
+            &:hover {
+              color: $primary;
+            }
+            &:active {
+              color: $primary;
+            }
+          }
+        }
+      }
+     
+      
+  }
+
+  /* Mobile Image Styles */
+.logo-container {
+    position: fixed;
+    top: 50px;
+    left: -100%; /* Off-screen initially */
+    z-index: 1999; /* Behind the menu, but above the rest of the content */
+    width: 100%;
+    overflow: hidden;
+    transition-delay: .2s;
+}
+
+.logo-container.active {
+    left: 1rem; /* Slide in when menu is active */
+}
+
+// Single Post Header styles
+
+.post-template-default.single header nav {
+  background-color: $primary !important;
+}
+
+article {
+  position: relative;
+  z-index: 0;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  background-color: rgba(255, 255, 255, .8);
+  width: 100%;
+}
+
+a.nav-link {
+  color: $primary;
+  text-decoration: none;
+  &:visited {
+    color: $primary;
+  }
+  &:hover {
+    color: $secondary;
+    text-decoration: underline;
+  }
+
+}

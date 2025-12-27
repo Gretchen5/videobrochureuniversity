@@ -1,0 +1,48 @@
+.contact-form {
+    border-radius: 20px;
+}
+
+#wpforms-submit-178 {
+    background-color: $secondary !important;
+    border: 1px solid $secondary !important;
+    color: #fff !important;
+    font-size: 1.5rem;
+    width: 200px;
+    font-weight: 600 !important;
+    transition: background 0.3s ease-in-out;
+    border-radius: 30px !important; 
+    margin-top: 1rem;
+}
+ 
+#wpforms-submit-178:hover {
+    background-color: #fff !important;
+    color: $secondary !important;
+}
+
+#wpforms-178 {
+    margin-top: 0;
+}
+
+#wpforms-form-178 .wpforms-submit-container {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
+
+// #wpforms-178-field_2-container .wpforms-field-label {
+//     color: #fff;
+// }
+
+// Contact Us Page
+
+fieldset > div, .wpforms-field-row, .wpforms-field-medium {
+    min-width: 100%;
+}
+
+
+
+
+
+
+
+
+

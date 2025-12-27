@@ -1,0 +1,41 @@
+#testimonials {
+  height: 430px;
+}
+
+#testimonialCarousel {
+  .carousel-inner > .item {
+    opacity: 0;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: block;
+    position: absolute;
+    :first-of-type {
+      position:relative;
+    } 
+  }
+  .carousel-indicators button {
+    background-color: $tertiary;
+  }
+}
+.testimonial-content {
+  .testimonial-inner-content {
+  
+    .review-image{
+      height: 120px;
+      width: 120px;
+      border-radius: 50%;
+      display: inline-block;
+      margin: 0 auto;
+      padding: 10px 9px 10px 10px;
+      border: solid 1px $secondary;
+      img{
+        border-radius: 50%;
+        width: 100%;
+      }
+    }
+   
+  }
+}
+
+

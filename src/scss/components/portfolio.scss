@@ -1,0 +1,19 @@
+.component--portfolio {
+    background-size: cover;
+   
+    background-repeat: no-repeat;
+    background-position: center;
+    div div {
+        .image-repeater-flexbox {
+            .each-image {
+                height: 275px;
+                background-size: cover;
+                background-repeat: no-repeat;
+                h3 {
+                    position: relative;
+                    z-index: 100;
+                }
+            }
+        }
+    }
+}

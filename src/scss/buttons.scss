@@ -1,0 +1,100 @@
+.cta-btn-primary {
+  color: #fff;
+  background-color: $primary;
+  border: 1px solid $primary;
+  padding: 10px 20px;
+  transition: ease-in-out 0.4s;
+  min-width: 220px;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  &:hover {
+    color: $primary;
+    background-color: #fff;
+  }
+  &:visited {
+    color: #fff;
+    background-color: $primary;
+  }
+  border-radius: 30px;
+}
+
+.cta-btn-secondary {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.5rem;
+  background-color: $secondary;
+  border: 1px solid $secondary;
+  padding: 10px 20px;
+  transition: ease-in-out 0.4s;
+  text-decoration: none;
+  &:hover {
+    color: $secondary;
+    background-color: #fff;
+    border: 1px solid $secondary;
+  }
+  &:visited {
+    color: #fff;
+    background-color: $secondary;
+  }
+  border-radius: 30px;
+}
+
+.cta-btn-cookies {
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  background-color: $secondary;
+  border: 1px solid $secondary;
+  padding: 10px 10px;
+  transition: ease-in-out 0.4s;
+  text-decoration: none;
+  &:hover {
+    color: $secondary;
+    background-color: #fff;
+    border: 1px solid $secondary;
+  }
+  &:visited {
+    color: #fff;
+    background-color: $secondary;
+  }
+  border-radius: 30px;
+}
+
+.cta-btn-white {
+  color: #fff;
+  background-color: transparent;
+  border: 1px solid #fff;
+  padding: 0.8rem 4rem;
+  transition: ease-in-out 0.4s;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+  
+  &:visited {
+    color: #fff;
+    
+  }
+  &:hover {
+    color: $primary;
+    background-color: #fff;
+  }
+  border-radius: 30px;
+}
+
+.btn-submit {
+  color: #fff !important;
+  background-color: transparent !important;
+  border: 1px solid #fff !important;
+  padding: 10px 20px;
+  transition: ease-in-out 0.4s !important;
+  &:hover {
+    color: $primary !important;
+    background-color: rgba(255, 255, 255, 0.7) !important;
+  }
+  border-radius: 30px;
+}
+
+.wpcf7-spinner {
+  display: none;
+}

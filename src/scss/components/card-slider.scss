@@ -1,0 +1,151 @@
+// .image-wrapper {
+//     max-width: 100%;
+//     height: 12em;
+//     img {
+//         max-width: 100%;
+//         max-height: 100%;
+//     }
+// }
+
+// @media screen and (min-width: 576px) {
+//     #carouselCards {
+//         .carousel-inner {
+//             display: flex;
+//             transition: transform 0.6s ease-in-out;
+//             .carousel-item {
+//                 display: block;
+//                 margin-right: 0;
+//                 flex: 0 0 calc(100%/4);
+//                 backface-visibility: hidden;
+//                 .card .image-wrapper {
+//                     max-width: 100%;
+//                     height: 23vh;
+//                 }
+//             }
+            
+//             .carousel-item.active {
+//                 display: block;
+//             }
+//         }
+       
+//     }
+    
+// }
+
+// // .carousel-inner {
+// //     padding: 1rem;
+// // }
+// #carouselCards .carousel-inner .carousel-item {
+//     .card {
+//         margin: 0 .2rem;
+//     }
+// }
+
+
+// #carouselCards-scroll-prev, #carouselCards-scroll-next {
+//     background-color: #e1e1e1;
+//     width: 6vh;
+//     height: 6vh;
+//     border-radius: 50%;
+//     top: 50%;
+//     transform: translateY(-50%);
+// }
+
+// #carouselCards-scroll-next {
+//     transform: translateX(33.333%);
+// }
+
+// #carouselCards-scroll-prev {
+//     transform: translateX(-33.333%);
+// }
+
+
+.component--image-slider {
+    .slick-track {
+        display: flex;
+        gap: 4;
+      }
+      .slick-track .slick-slide {
+        display: flex;
+        height: auto;
+        align-items: center;
+        justify-content: center;
+      }
+}
+
+.component--testimonial-slider {
+     /* the slides */
+    .slick-slide {
+        margin: 0 2rem;
+    }
+
+    /* the parent */
+    .slick-list {
+        margin: 0 -10px;
+        box-sizing: initial;
+        padding: 25px 0px;
+    }
+
+    .slide-content {
+        min-height: 350px;
+        @media screen and (min-width: 768px) {
+            min-height: 275px;
+        }
+    }
+    .slick-dots li button:before {
+        color: $primary;
+        opacity: .5;
+        font-size: 2rem;
+    }
+
+    li.slick-active button:before {
+        color: $primary !important;
+        opacity: 1 !important;
+    }
+}
+
+
+
+.slick-prev:before {
+    display: none;
+    @media screen and (min-width: 500px) {
+        display: block;
+        left: -7px;
+    }
+    @media screen and (min-width: 992px) {
+        left: 0;
+    }	
+}
+
+.slick-next:before {
+    display: none;
+    @media screen and (min-width: 500px) {
+        display: block;
+        right: -7px;
+    }
+    @media screen and (min-width: 992px) {
+        right: 0;
+    }	
+}
+
+.slick-next {
+    top: 43% !important;
+  
+}
+
+.slick-next::before {
+
+    
+    content: url('/wp-content/uploads/2024/05/right_arrow.svg') !important;
+} 
+
+.slick-prev {
+    top: 43% !important;
+
+}
+
+
+.slick-prev::before {
+
+    content: url('/wp-content/uploads/2024/05/left_arrow.svg') !important;  
+}

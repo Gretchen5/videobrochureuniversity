@@ -1,0 +1,18 @@
+$primary: #122b50;
+$secondary: #46852c;
+$tertiary: #0494d0 ;
+$basic: #4d4d4d;
+$white: #fff;
+$gray: #f9f9f9;
+
+// Responsive Variables
+$extraBig-device: "only screen and (min-width: 1600px)";
+$laptop-device: "only screen and (min-width: 1200px) and (max-width: 1599px)";
+$desktop-device: "only screen and (min-width: 992px) and (max-width: 1199px)";
+$tablet-device: "only screen and (min-width: 768px) and (max-width: 991px)";
+$large-mobile: "only screen and (max-width: 767px)";
+$small-mobile: "@media screen and (max-width: 575px)";
+$extra-small-mobile: "only screen and (max-width: 479px)";
+
+// Default Transition
+$transition: all 0.25s cubic-bezier(0.645, 0.045, 0.355, 1);

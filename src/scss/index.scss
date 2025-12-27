@@ -1,0 +1,27 @@
+.blog-heading-link, .posted-on a {
+    text-decoration: none;
+    &:hover {
+        color: $tertiary;
+        text-decoration: underline;
+    }
+    &:visited {
+        color: $primary;
+        
+    }
+}
+
+.nav-links {
+   padding: 0 2.5rem;
+}
+.nav-previous, .nav-next {
+    padding: 1.5rem 0;
+    a {
+        text-decoration: none;
+        &:visited {
+            color: $primary;
+        }
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}

@@ -1,0 +1,51 @@
+// Masthead Styles
+
+.component--masthead {
+  margin-top: 32px;
+  @media screen and (min-width: 576px) {
+    margin-top: 91px;
+  }
+    p {
+      font-size: 1.2rem;
+    }
+    .masthead-image {
+      background-size: cover;
+      height: 600px;
+      background-repeat: no-repeat;
+      background-position: 90% bottom;
+      @media screen and (min-width: 576px) {
+        height: 500px;
+      }
+      @media screen and (min-width: 1700px) {
+        height: 700px;
+      }
+    
+      .masthead-content-container {
+       
+        .content-flex {
+         
+          .masthead-content {
+            .subheading {
+              font-size: 1rem;
+              @media screen and (min-width: 768px) {
+                font-size: 1.75rem;
+              }
+            }
+            p {
+              font-size: 1rem;
+            }
+          }
+        }
+      }
+    }
+}
+
+
+.homepage-masthead-height, .masthead-content-container {
+  height: 600px;
+  @media screen and (min-width: 576px) {
+    height: 500px;
+  }
+}
+
+  

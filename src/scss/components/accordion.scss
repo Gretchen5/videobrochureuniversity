@@ -1,0 +1,26 @@
+// search input
+#accordion_search_bar_container {
+    position: relative;
+    &:after { 
+        content: url('/wp-content/uploads/2024/05/search-icon.svg');
+      width: 18px;
+      height: 18px;
+      position: absolute;
+      right: 10px;
+      bottom: 10px; 
+    }  
+    #accordion_search_bar {
+      display: block;
+      margin: 10px auto;
+      width: 100%;
+      padding: 7px 10px;
+      border: 1px solid #eaeaea;
+      border-radius: 25px;
+      outline: 0;
+    }
+  }
+
+  .accordion-button:not(.collapsed) {
+    background-color: rgba(4, 148, 208, .2);
+
+  }

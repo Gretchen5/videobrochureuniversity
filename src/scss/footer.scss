@@ -1,0 +1,44 @@
+.menu-link {
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+.footer-sm-links img {
+    &:hover {
+       opacity: 50%; 
+    } 
+}
+
+.logo a, .footer-link {
+    text-decoration: none;
+    color: #fff;
+    &:visited {
+      color: #fff;
+    }
+    &:hover {
+      text-decoration: underline;
+      color: #fff;
+    }
+  
+  }
+
+  .modal-dialog-bottom-left {
+    position: fixed;
+    bottom: 20px !important;
+    left: 20px !important;
+    margin: 0;
+    width: 350px;
+    z-index: 1050; 
+}
+
+#cookieBanner {
+    .modal-content {
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        text-align: center;
+    }
+    .modal-backdrop {
+        display: none; 
+    }
+}
